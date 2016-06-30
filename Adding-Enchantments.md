@@ -23,6 +23,21 @@ There are only two fields to set, `level` and `allow_treasure`. The higher the `
 
 In vanilla Minecraft, tools are usually generated with enchantment levels around 16 and books are generated with a level up to 30. Only books are generated with treasure enchantments. However, since these are your trades, you can put whatever you like.
 
+### Automatic pricing for enchanted books
+
+You can add an automatic, random price to books that are randomly generated. Just change the first ingredient to auto, like so:
+
+```
+  ...
+    trade1:
+      result:
+        material: enchanted_book
+        enchantment:
+          allow_treasure: true
+      ingredient1: auto
+      ingredient2: book
+```
+
 ## Writing Your Own Enchantments
 
 If you want more control over what enchantments are generated, you can write out the specifics yourself. Number enchantments on items the same way you would number tiers and trades. (e.g. enchant1, enchant2...)
