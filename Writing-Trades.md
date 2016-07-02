@@ -33,7 +33,7 @@ cleric:
         material: currency
     trade2:
       result:
-        material: dye
+        material: ink_sack
         min: 1
         max: 2
         data: 4
