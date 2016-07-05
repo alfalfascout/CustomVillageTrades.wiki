@@ -163,6 +163,22 @@ Now if you view the trade, our golden axe is pretty weathered. And the price the
 
 For tools, the `data` value represents how much damage they've taken. For other items, the `data` value indicates a variation. If you can't find the material you want in [Spigot's Materials Doc](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html), try checking the Minecraft Wiki to see if it's a variant of another item. [Dyes](http://minecraft.gamepedia.com/Dye#Data_values), for example.
 
+### Name and Lore
+
+You can add custom names and lore to your items in much the same way as data values.
+
+```
+    trade3:
+      result:
+        material: golden_apple
+        name: appaloosa
+        lore: not a real horse,just an apple
+      ingredient1:
+        material: clay_brick
+```
+
+You can name each item with the `name` field. You can use the `lore` field similarly, with commas (`,`) to create new lines. Now our cleric will sell an apple masquerading as a horse.
+
 ### More tiers, more trades
 
 Making another tier is very similar to making another trade. Call it `tier2`, start over from `trade1`, and continue in that fashion until you've added as many trades & tiers as you like.
@@ -183,4 +199,4 @@ cleric:
         max: 2
 ```
 
-Now you've got one weird cleric, who buys eggs and sells broken axes in exchange for dirt. But it was all in the pursuit of knowledge.
+Now you've got one weird cleric, who buys eggs and sells golden apples in exchange for bricks. But it was all in the pursuit of knowledge.
