@@ -1,6 +1,6 @@
 # Writing Trades
 
-With CustomVillageTrades, you can write a few new trades into villagers' trade lists, replace the entire list, or erase it altogether. This article will show you how to write in any number of new trades. Open `config.yml` in CustomVillageTrades' folder in your server plugins to get started.
+With CustomVillageTrades, you can write a few new trades into villagers' trade lists, replace the entire list, or erase it altogether. This article will show you how to write in any number of new trades. Open `config.yml` in CustomVillageTrades' folder in your server plugins to get started. After making any changes, you can use `/cvt reload` to load them into your server.
 
 ## Global Settings
 
@@ -211,4 +211,4 @@ cleric:
         max: 2
 ```
 
-Now you've got one weird cleric, who buys eggs and sells golden apples in exchange for bricks. But it was all in the pursuit of knowledge.
+Now you've got one weird cleric, who buys eggs and sells golden apples in exchange for bricks. But it was all in the pursuit of knowledge. Remember to do `/cvt reload` to see the effect of your changes ingame!
