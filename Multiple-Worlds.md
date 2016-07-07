@@ -13,11 +13,11 @@ worlds:
     world_the_end: config.yml
 ```
 
-The plugin automatically takes your list of worlds and sets them to get their trades from `config.yml` when you first run it. This is the section that you modify when you want to tell your plugin what trade list to load for what world.
+The plugin automatically takes your list of worlds and sets them to get their trades from `config.yml` when you first run it. This is the section that you modify when you want to tell your plugin what trade list to load for what world. You can use `/cvt reload` to load your new settings after you make changes.
 
 ### Different trades, please
 
-To use a different trade tree for one of your worlds, just change the file name in the world tree. The plugin will automatically generate a file for you to modify next time you run it.
+To use a different trade tree for one of your worlds, just change the file name in the world tree. The plugin will automatically generate a file for you to modify next time you start your server or run `/cvt reload`. 
 
 ```
 worlds:
@@ -26,7 +26,7 @@ worlds:
     world_the_end: config.yml
 ```
 
-Here we created `nether.yml` for the nether. When you restart the plugin and open up `nether.yml`, you should find the default trade tree, ready for you to customize.
+Here we created `nether.yml` for the nether. When you reload the plugin and open up `nether.yml`, you should find the default trade tree, ready for you to customize.
 
 ### No trades, please
 
