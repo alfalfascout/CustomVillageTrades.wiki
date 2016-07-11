@@ -114,7 +114,7 @@ cleric:
         material: currency
 ```
 
-The `material` is the type of each item in the trade. Here, `currency` is shorthand for whatever you've set as the currency for your villagers earlier in `config.yml`. Some of the materials in the Spigot API are named differently from what you've seen in Minecraft, so check their [Materials Doc](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) if you're not sure or you're getting errors. 
+The `material` is the type of each item in the trade. Here, `currency` is shorthand for whatever you've set as the currency for your villagers earlier in `config.yml`. Some of the materials in the Spigot API are named differently from what you've seen in Minecraft, so check their [Materials Doc](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) if you're not sure or you're getting errors. For more complicated items like spawn eggs, check the [Complex Items](https://github.com/alfalfascout/CustomVillageTrades/wiki/Complex-Items) page.
 
 ### Amount
 
