@@ -14,6 +14,10 @@ If you set `allow_vanilla_trades` to `false`, Minecraft's trade generation will 
 
 `currency` is the currency used for all trades, vanilla and custom. Anywhere you write `currency` as a material in a trade tier, it will be replaced by the material you set here. By default it is `emerald`, but you can change it to any material you like. Check [Spigot API's Material Docs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) for a list of valid materials.
 
+### overwrite-unknown-villagers
+
+`overwrite-unknown-villagers` can only be set in the main config file. If you set it to `true`, _all_ villagers will have their trades reset to the first tier of their trade tree when the plugin first learns about them. This is useful for getting rid of unwanted vanilla trades that existing villagers may have before you install the plugin. However, it may not always give existing villagers all the new trades they should have. Use with caution.
+
 ## The Trade Tree
 
 To give you an idea of what a complete trade tree looks like, here's an example of what a cleric's vanilla trades look like.
