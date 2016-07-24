@@ -1,6 +1,6 @@
 # Complex Items
 
-Want to include something complicated in your trades? Spawn eggs are currently the only example on this page, but other complex items may come as they are requested or the plugin improves. Open up your favorite trade tree and let's get started.
+Want to include something complicated in your trades? Like spawn eggs, potions, books, banners, and fireworks? Open up your favorite trade tree and let's get started.
 
 ## Items without `make` commands
 
