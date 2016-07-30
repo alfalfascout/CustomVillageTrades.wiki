@@ -18,6 +18,21 @@ If you set `allow_vanilla_trades` to `false`, Minecraft's trade generation will 
 
 `overwrite-unknown-villagers` can only be set in the main config file. If you set it to `true`, _all_ villagers will have their trades reset to the first tier of their trade tree when the plugin first learns about them. This is useful for getting rid of unwanted vanilla trades that existing villagers may have before you install the plugin. However, it may not always give existing villagers all the new trades they should have. Use with caution.
 
+### acquire and replenish
+
+`acquire` represents how many uses trades will have when a villager first gets them. By default, a trade can be used 7 times before it becomes locked and must be replenished by trading something different. `replenish` represents how many uses a trade will be restocked with when that happens. You can set them either to a positive number or a positive range with `min` and `max`. 
+
+```
+acquire: 1
+replenish:
+  min: 2
+  max: 10
+```
+
+### override_vanilla_acquire
+
+If you set `override_vanilla_acquire` to `true`, even default minecraft trades will match the number of uses you set in `acquire`. If you set it to `false`, vanilla trades will get their default 7 uses. 
+
 ## The Trade Tree
 
 To give you an idea of what a complete trade tree looks like, here's an example of what a cleric's vanilla trades look like.
@@ -194,6 +209,21 @@ You can add custom names and lore to your items in much the same way as data val
 ```
 
 You can name each item with the `name` field. You can use the `lore` field similarly, with commas (`,`) to create new lines. Now our cleric will sell an apple masquerading as a horse.
+
+### Acquire less or more
+
+You can give any trade its own number or range of uses when it's generated.
+
+```
+    trade4:
+      result:
+        material: magma_cream
+      ingredient1:
+        material: nether_brick_item
+      acquire: 500
+```
+
+With `acquire`, we can give our cleric a nearly unlimited nether item exchange program. Or, we could give a trade only one use to start with, for a particularly stingy shop. You can also use `min` and `max` values if you'd like a more varied number. If you don't put a value in `acquire`, it will use the default value for the current world.
 
 ### More tiers, more trades
 
