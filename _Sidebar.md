@@ -1,7 +1,5 @@
 # Table of Contents
 
-***
-
 0. [Home](https://github.com/alfalfascout/CustomVillageTrades/wiki)
 0. [Writing Trades](https://github.com/alfalfascout/CustomVillageTrades/wiki/Writing-Trades)
   1. [Adding Enchantments](https://github.com/alfalfascout/CustomVillageTrades/wiki/Adding-Enchantments)
